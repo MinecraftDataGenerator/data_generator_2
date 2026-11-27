@@ -1,4 +1,4 @@
-// 26.4-pre-1	2026-11-24T23:23:45.063911455	vanilla/Default Components
+// 26.4-pre-2	2026-11-27T22:30:11.176305617	vanilla/Default Components
 144e206cb8c0672d205951c6ed38e5f5b6bf0e19 reports/minecraft/components/item/infested_stone_bricks.json
 50a74bd700df06d7b8ce120a7b7809481ca317d3 reports/minecraft/components/item/dead_brain_coral_fan.json
 bc641b71f7b5f686707ce1500ed2592717ef8485 reports/minecraft/components/item/cyan_shulker_box.json
@@ -958,8 +958,8 @@ b9e4c2f1a748932c97522e8ca48d58dd744469c2 reports/minecraft/components/item/chise
 2b5e14f557dd62457086b4b511bef41f2087e386 reports/minecraft/components/item/stripped_birch_log.json
 e8c39bb378469e0c09706bfb2c44db05ceed3e53 reports/minecraft/components/item/magenta_bundle.json
 2009803d543379a5a25183ac4dfabeb526e5b243 reports/minecraft/components/item/sunflower.json
-a2430dd2a9c9debe88f93be4db4099d5e509b908 reports/minecraft/components/item/bell.json
 046c6f648188be6bbb540ad37431c3fe85458d95 reports/minecraft/components/item/scaffolding.json
+a2430dd2a9c9debe88f93be4db4099d5e509b908 reports/minecraft/components/item/bell.json
 42921acc41ba6782434c0f19783d9723c55961ae reports/minecraft/components/item/black_carpet.json
 0a6bcbd79139baa2fa9cdbd696c4324ec097e081 reports/minecraft/components/item/purple_concrete.json
 8e8ff62f55cd7092d13835407f99379950523497 reports/minecraft/components/item/sculk_shrieker.json
