@@ -1,4 +1,4 @@
-// 26.4-pre-2	2026-11-27T22:30:11.197511971	vanilla/Tags for minecraft:potion
+// 26.4-pre-3	2026-12-02T12:16:19.684047074	vanilla/Tags for minecraft:potion
 cf3608bd187922aeb48c566c19e8482b0dca34c7 data/minecraft/tags/potion/extinguishes_entities.json
 cf3608bd187922aeb48c566c19e8482b0dca34c7 data/minecraft/tags/potion/douses_fire.json
 9e885220738644480366f478a3321f8549cacf41 data/minecraft/tags/potion/tradeable.json

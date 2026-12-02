@@ -1,4 +1,4 @@
-// 26.4-pre-2	2026-11-27T22:30:11.192172075	vanilla/Tags for minecraft:block
+// 26.4-pre-3	2026-12-02T12:16:19.675704617	vanilla/Tags for minecraft:block
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/default_immune_to.json
 071a9e24bca27e3717a9ff3a9d7cb2c977088a75 data/minecraft/tags/block/concrete_slabs.json
 1b34690c952fb0cae947d85b752e19a7a83a453b data/minecraft/tags/block/oak_logs.json
@@ -195,8 +195,8 @@ c80b1d012971f56913dc513b63585a6ff72cd3ce data/minecraft/tags/block/supports_suga
 65111dce44b1fa957a52d1cce0ae3f4eebfe803f data/minecraft/tags/block/frog_prefer_jump_to.json
 4b3a4c310cf37ae02e8a2814af654638cdaecaa5 data/minecraft/tags/block/base_stone_overworld.json
 c76acfdbd66a8bd29a7896ca07c5ae7beb0fc775 data/minecraft/tags/block/washed_away_by_fluids.json
-991b4b13f517a78c2fdff9d9a6e631ecaf58a920 data/minecraft/tags/block/ice_melts_when_destroyed_above.json
 f0f92c5f0b5c5412980a4ca8436b4cb180919deb data/minecraft/tags/block/melts_icicle_above.json
+991b4b13f517a78c2fdff9d9a6e631ecaf58a920 data/minecraft/tags/block/ice_melts_when_destroyed_above.json
 cfab2ab481bf476a645d326b87627918009b9e50 data/minecraft/tags/block/shulker_does_not_teleport_to.json
 9994f212884e8264af96eaba34aa7e89696d8994 data/minecraft/tags/block/supports_chorus_plant.json
 ab8bc29e7b3b95dbe4e8f35ee876efa1b2c5fe0a data/minecraft/tags/block/overrides_mushroom_light_requirement.json
@@ -287,8 +287,8 @@ a2c241225b687d962d7c986e6cbe8be5184f847c data/minecraft/tags/block/doors.json
 e2b98cd7275b1c8b899c0b18fef2a649635e4ab4 data/minecraft/tags/block/blocks_motion.json
 62b3c476ebacc9707c4f2ddcc513e14294fd1988 data/minecraft/tags/block/needs_iron_tool.json
 f8df96f451977abc092fb76c1e56ca36243c61d7 data/minecraft/tags/block/cannot_replace_below_tree_trunk.json
-9eaa40cdc7d24db027be3eac878536ce597e2b3a data/minecraft/tags/block/badlands_terracotta.json
 85623009722e5c7ecd50cf18465b084421c3e421 data/minecraft/tags/block/sculk_replaceable.json
+9eaa40cdc7d24db027be3eac878536ce597e2b3a data/minecraft/tags/block/badlands_terracotta.json
 1d06a2ee122e3edcd98600fe98e131c26392d4bf data/minecraft/tags/block/coral_blocks.json
 5dd31802db86a7a667ea7c511e002fe34f572850 data/minecraft/tags/block/edible_for_sheep.json
 9994f212884e8264af96eaba34aa7e89696d8994 data/minecraft/tags/block/supports_chorus_flower.json
