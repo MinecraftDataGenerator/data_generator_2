@@ -1,4 +1,4 @@
-// 26.4-pre-3	2026-12-02T12:16:19.652658986	vanilla/Default Components
+// 26.4-rc-1	2026-12-03T16:19:19.759309913	vanilla/Default Components
 144e206cb8c0672d205951c6ed38e5f5b6bf0e19 reports/minecraft/components/item/infested_stone_bricks.json
 50a74bd700df06d7b8ce120a7b7809481ca317d3 reports/minecraft/components/item/dead_brain_coral_fan.json
 bc641b71f7b5f686707ce1500ed2592717ef8485 reports/minecraft/components/item/cyan_shulker_box.json
@@ -122,8 +122,8 @@ d7180867b4252fdfb04870fe16c5c8dd9711d5ae reports/minecraft/components/item/acaci
 184231f54f22dd434e5b2e15574255941b55e5ee reports/minecraft/components/item/smoker.json
 638e2f5d79d26ef7794f99e6cd60a3fe00b794e2 reports/minecraft/components/item/dried_ghast.json
 7214a1e0262cd43f980d83ace7be6eba4b5f0612 reports/minecraft/components/item/yellow_terracotta.json
-460855687dd328ec4ac4bbe2573994519acc11a5 reports/minecraft/components/item/blue_ice.json
 abaa2a5f441a49d9d4754778aa57d8776134dc60 reports/minecraft/components/item/lime_concrete_slab.json
+460855687dd328ec4ac4bbe2573994519acc11a5 reports/minecraft/components/item/blue_ice.json
 5901cec8e280deac5947cf88c21fc29798589099 reports/minecraft/components/item/magenta_cushion.json
 d41519a141596d34e65c0c04687caf35aa5cfb07 reports/minecraft/components/item/slime_spawn_egg.json
 7b6fd5172d50a4cfb08203a03007045b492452d2 reports/minecraft/components/item/polar_bear_spawn_egg.json

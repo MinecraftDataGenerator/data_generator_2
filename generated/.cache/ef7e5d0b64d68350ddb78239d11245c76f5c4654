@@ -1,4 +1,4 @@
-// 26.4-pre-3	2026-12-02T12:16:19.659620517	vanilla/Tags for minecraft:villager_trade
+// 26.4-rc-1	2026-12-03T16:19:19.768612864	vanilla/Tags for minecraft:villager_trade
 8e206eb5b523d15247b9c247720d2ede19c6f388 data/minecraft/tags/villager_trade/common_smith/level_2.json
 8eafe6516e5fae133a13313f56473f297be45385 data/minecraft/tags/villager_trade/librarian/level_5.json
 b95fffffb7de49538ebc6cc79772e4dbd7644071 data/minecraft/tags/villager_trade/fisherman/level_5.json
@@ -14,8 +14,8 @@ e966bb524ef46e9d0c0e48cad30c471bd2f979d5 data/minecraft/tags/villager_trade/wand
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/villager_trade/common_smith/level_3.json
 02eb24d3108e0e13fe173207b0474282779033c7 data/minecraft/tags/villager_trade/cleric/level_2.json
 0f265e2b28702eebb4ef1c9ab2bb2aa3bf119698 data/minecraft/tags/villager_trade/toolsmith/level_5.json
-073e083e7bf12d2bbb33d2d901330def03a22b58 data/minecraft/tags/villager_trade/leatherworker/level_2.json
 b8bf4021e263f99596d640ba4ac1a7ada2304f3c data/minecraft/tags/villager_trade/wandering_trader/buying.json
+073e083e7bf12d2bbb33d2d901330def03a22b58 data/minecraft/tags/villager_trade/leatherworker/level_2.json
 4a6759c35e8add561afdf6bdff55e07477cef1e2 data/minecraft/tags/villager_trade/toolsmith/level_1.json
 8f1861c71450eff971941dd6c074512144e030a6 data/minecraft/tags/villager_trade/leatherworker/level_5.json
 184a747c81689b72fe3950101fc01072eb664e43 data/minecraft/tags/villager_trade/cartographer/level_4.json
