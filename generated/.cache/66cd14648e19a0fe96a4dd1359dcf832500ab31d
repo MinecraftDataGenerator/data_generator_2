@@ -1,9 +1,9 @@
-// 26.4-rc-1	2026-12-03T16:19:19.801570234	vanilla/Tags for minecraft:worldgen/structure
+// 26.4-rc-2	2026-12-08T03:22:06.625560814	vanilla/Tags for minecraft:worldgen/structure
 6e9b88a9d7545d083cd0118cff815131cf329080 data/minecraft/tags/worldgen/structure/on_savanna_village_maps.json
 a124e2034270a8639a98494959c2524661377ecc data/minecraft/tags/worldgen/structure/shipwreck.json
 ea2d641d38f18e44797c05133e20ba3596f9a94c data/minecraft/tags/worldgen/structure/on_buried_trial_chambers_maps.json
-7d144e52b87edf090c249af45d654d5019ff4f50 data/minecraft/tags/worldgen/structure/on_desert_pyramid_maps.json
 f2fcdb1c324a7e0da59584ee097fe514ea673fc4 data/minecraft/tags/worldgen/structure/mineshaft.json
+7d144e52b87edf090c249af45d654d5019ff4f50 data/minecraft/tags/worldgen/structure/on_desert_pyramid_maps.json
 b7bd8648d4c7ae854b5ade78f6c28ce2dac1b41b data/minecraft/tags/worldgen/structure/on_abandoned_camp_flower_forest.json
 ffb1ae5133cbbafa849ea42c6110ebadcda39dbe data/minecraft/tags/worldgen/structure/on_desert_village_maps.json
 4d92943fafdfded03126ec0627466acbb025902d data/minecraft/tags/worldgen/structure/cats_spawn_in.json
