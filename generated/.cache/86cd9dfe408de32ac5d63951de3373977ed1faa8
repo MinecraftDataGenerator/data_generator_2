@@ -1,4 +1,4 @@
-// 26.4-rc-2	2026-12-08T03:22:06.615261248	vanilla/Tags for minecraft:block
+// 26.4	2026-12-09T00:32:54.613065934	vanilla/Tags for minecraft:block
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/default_immune_to.json
 071a9e24bca27e3717a9ff3a9d7cb2c977088a75 data/minecraft/tags/block/concrete_slabs.json
 1b34690c952fb0cae947d85b752e19a7a83a453b data/minecraft/tags/block/oak_logs.json
@@ -59,8 +59,8 @@ d781196b0827aeafb4cec04c2353f926ce42798b data/minecraft/tags/block/beneath_tree_
 199f846e50e5c4bbc441db88bfe1214be3fe1683 data/minecraft/tags/block/wither_immune_to.json
 1fa725459f51aa8496c329cc2ac5530c0dc5bb7d data/minecraft/tags/block/bee_growables.json
 4c672e7c1b0dbe433f81fd42e8b7ff26253ef8f3 data/minecraft/tags/block/wooden_pressure_plates.json
-a7909c7163d85f8e0b928c566fc0f89cc89e9b04 data/minecraft/tags/block/prevent_mob_spawning_inside.json
 db27381b88d5d5f6202262fe27fc953ee9dbbbf6 data/minecraft/tags/block/all_hanging_signs.json
+a7909c7163d85f8e0b928c566fc0f89cc89e9b04 data/minecraft/tags/block/prevent_mob_spawning_inside.json
 f0f92c5f0b5c5412980a4ca8436b4cb180919deb data/minecraft/tags/block/causes_periodic_geyser_eruptions.json
 0b23673eb8a737774894657816f7c63d548a34a0 data/minecraft/tags/block/foxes_spawnable_on.json
 f2d157c74ee8ecf79c617125630cf289a3340caf data/minecraft/tags/block/sculk_growth_inhibitors.json

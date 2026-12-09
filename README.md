@@ -1,1 +1,1 @@
-# Minecraft Data - 26.4-rc-2
+# Minecraft Data - 26.4

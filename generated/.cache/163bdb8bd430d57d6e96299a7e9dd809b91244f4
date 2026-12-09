@@ -1,4 +1,4 @@
-// 26.4-rc-2	2026-12-08T03:22:06.624156955	vanilla/Tags for minecraft:entity_type
+// 26.4	2026-12-09T00:32:54.620648886	vanilla/Tags for minecraft:entity_type
 74f0fafb937575d7472ef54ae86e0a6ea46b6bab data/minecraft/tags/entity_type/can_wear_horse_armor.json
 bb7b6f7f302ad860e4bf695fe03aef6d7a5b2533 data/minecraft/tags/entity_type/can_turn_in_boats.json
 1f530932eab976d894e835ba8fa845e9ccecf9ad data/minecraft/tags/entity_type/arthropod.json
@@ -22,8 +22,8 @@ e8887e949992b2478423fdd15dfa070bfc1ae5ef data/minecraft/tags/entity_type/boat.js
 938693c0d925c28b546fc000571541b1f61e42c1 data/minecraft/tags/entity_type/immune_to_infested.json
 a8940a6817c182c8cead86eb02e5b2e19a1d4471 data/minecraft/tags/entity_type/immune_to_wither.json
 7b0afc33956c29f4d47227abcfa62488a85697a8 data/minecraft/tags/entity_type/cannot_be_dismounted_by_item_usage.json
-3380f800be25da3a693166b447d67fcc6a75326e data/minecraft/tags/entity_type/can_equip_saddle.json
 bb7b6f7f302ad860e4bf695fe03aef6d7a5b2533 data/minecraft/tags/entity_type/deflects_projectiles.json
+3380f800be25da3a693166b447d67fcc6a75326e data/minecraft/tags/entity_type/can_equip_saddle.json
 4c073b476785113705dfd3c6b286a337ddbd56b0 data/minecraft/tags/entity_type/beehive_inhabitors.json
 1a9ff8b6300d09673692b0b494e91f2683c5c4d8 data/minecraft/tags/entity_type/cannot_be_age_locked.json
 d108935ea565f22643f51f9b7f152a08b9a831d0 data/minecraft/tags/entity_type/not_scary_for_pufferfish.json
