@@ -1,4 +1,4 @@
-// 26.4	2026-12-09T00:32:54.612776507	vanilla/Tags for minecraft:worldgen/biome
+// 26.4.1-rc-1	2026-12-10T16:24:50.069691131	vanilla/Tags for minecraft:worldgen/biome
 6410267e4c6c6e433ffa5df5cb5f1fefed919409 data/minecraft/tags/worldgen/biome/spawns_coral_variant_zombie_nautilus.json
 f813468c93191d40d0ec09e399b71a5f9c33ce5d data/minecraft/tags/worldgen/biome/has_structure/ocean_ruin_warm.json
 a438c3523b28cc2043b791a74838a96895e2390d data/minecraft/tags/worldgen/biome/generated_in_below_zero_retrogen.json
@@ -20,8 +20,8 @@ a053eff4bd26b67c251ccf59a66ab8a98bbe5f6b data/minecraft/tags/worldgen/biome/is_b
 eac36e45c24e9f2ff3c1f50ad2ea4fc921892916 data/minecraft/tags/worldgen/biome/has_structure/village_taiga.json
 92d2cbd84ddef8c77972b539dd8c7cffaa131aed data/minecraft/tags/worldgen/biome/reduce_water_ambient_spawns.json
 ff13fafcc6c847d2ce8a4262842bf1316dc580ea data/minecraft/tags/worldgen/biome/has_structure/shipwreck_beached.json
-b9b9a89d53e4bbc5b46e626c5a84380aa29fcad0 data/minecraft/tags/worldgen/biome/is_overworld.json
 afd9da16b8e57511d3b12c69ccd4555d71ebb29f data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_ocean.json
+b9b9a89d53e4bbc5b46e626c5a84380aa29fcad0 data/minecraft/tags/worldgen/biome/is_overworld.json
 66e7b7e8a1eeff59655dd708585483f40385eab1 data/minecraft/tags/worldgen/biome/water_on_map_outlines.json
 378840c455ad2277df61b86384bba36f3ec8b253 data/minecraft/tags/worldgen/biome/without_wandering_trader_spawns.json
 2ea2f6b4e52c4ebdcb58dd12967cff289aefa815 data/minecraft/tags/worldgen/biome/has_structure/abandoned_camp_meadow.json
