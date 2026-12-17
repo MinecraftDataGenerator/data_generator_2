@@ -1,4 +1,4 @@
-// 26.4.1-rc-4	2026-12-16T22:03:49.060573423	vanilla/Default Components
+// 26.4.1	2026-12-17T18:50:34.913735641	vanilla/Default Components
 144e206cb8c0672d205951c6ed38e5f5b6bf0e19 reports/minecraft/components/item/infested_stone_bricks.json
 50a74bd700df06d7b8ce120a7b7809481ca317d3 reports/minecraft/components/item/dead_brain_coral_fan.json
 bc641b71f7b5f686707ce1500ed2592717ef8485 reports/minecraft/components/item/cyan_shulker_box.json
@@ -226,8 +226,8 @@ bfb5ac80cb04e18cf558ddfa8a2d3857be57d724 reports/minecraft/components/item/lime_
 4e755630b14bd5086ffaf529a47b0ea89f857397 reports/minecraft/components/item/mud_brick_slab.json
 0385994a2d6933fd5f2b2770cdf096650828dc58 reports/minecraft/components/item/jungle_boat.json
 e2ef20cb268d120b730387fe8c73285740dea8bb reports/minecraft/components/item/chest.json
-08fd9024def9b4bc2f14689164b7b2cdfd77924a reports/minecraft/components/item/purple_harness.json
 775a0cef0b3193a6fa92f493b9ed9059a09c2e3b reports/minecraft/components/item/lime_candle.json
+08fd9024def9b4bc2f14689164b7b2cdfd77924a reports/minecraft/components/item/purple_harness.json
 c6393dab1512e67437c6a3aa17784cf4924f573e reports/minecraft/components/item/melon.json
 4f8d726767bb161881c77cdb15701fe4248d1719 reports/minecraft/components/item/silverfish_spawn_egg.json
 689bd49c1b9eeb609153d6f841daa67a30ed90c3 reports/minecraft/components/item/blue_dye.json
